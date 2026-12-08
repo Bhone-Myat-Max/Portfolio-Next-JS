@@ -1,1 +1,6 @@
-printf "node_modules/\n.next/\n.env*\n" >> .gitignore
+node_modules/
+.next/
+out/
+*.tsbuildinfo
+.env*
+!.env.example
